@@ -1,4 +1,4 @@
-# 🧠 Integración con MLflow
+# Integración con MLflow
 
 ## Descripción del problema
 Este proyecto consiste en la implementación de un flujo completo de Machine Learning para el seguimiento y gestión de experimentos mediante **MLflow**.  
